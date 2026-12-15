@@ -8,7 +8,7 @@ Com o objetivo de evitar poluição visual, este componente limita a abertura a 
 ## 📍 Live Demo
 Veja o projeto no seu navegador:
 
-<a href="https://dcastrodev.github.io/acordeon/"><strong>🔗 Click to View</strong></a>
+<a href="https://dcastrodev.github.io/accordion/"><strong>🔗 Click to View</strong></a>
 
 ## Tecnologias Utilizadas
 - **HTML5**
