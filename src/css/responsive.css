@@ -1,0 +1,35 @@
+@media(max-width: 500px){
+    section#faqSection{
+        flex-direction:column;
+        align-items: center;
+        max-width: 400px;
+        min-height: 380px;
+    }
+    #questions li div{
+        padding-bottom: 5px;
+    }
+
+    .logoFaq{
+        filter: drop-shadow(5px 10px 5px #00000062);
+        align-self: auto;
+        background-color: black;
+        justify-content: center;
+    }
+
+    .logoFaq img{
+        width: 150px;
+        height: 150px;
+        top: -145px;
+        right: 0;
+        left:20px;
+        bottom: 50px;
+    }
+
+}
+
+@media(max-width: 440px){
+    section#faqSection{
+        max-width: 350px;
+    }
+
+}

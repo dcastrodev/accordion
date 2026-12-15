@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html{
+    background-color: white;
+    height: 100%;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+    background-color: #e5e5e5;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+section#faqSection{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 655px;
+    height: 347px;
+    padding: 60px 37px;
+    box-sizing: border-box;
+    border-radius: 21px;
+    background-color: #fcfcfc;
+    box-shadow: 0px 20px 20px -10px #00000077;
+}
+
+.logoFaq{
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-width: 191px;
+    align-self: stretch;
+}
+
+.logoFaq img{
+    position: absolute;
+    width: 278px;
+    height: 293px;
+    right: 40px;
+}
+
+
+div#questions{
+    flex-grow: 1;
+    align-self: stretch;
+}
+
+#questions h2{
+    font-weight: 700;
+    font-size: 25px;
+}
+
+#questions li{
+    list-style: none;
+    padding: 15px 0;
+}
+
+#questions li:not(li:last-child){
+    border-bottom: 1px solid #d4d4d4;
+
+}
+
+.faqList h3{
+    font-weight: 500;
+    font-size: 17px;
+    cursor: pointer;
+    display: flex;
+    user-select: none;
+}
+
+.faqList h3::after{
+    content: '';
+    display: inline-block;
+    margin-left: auto;
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+    background: url("../image/setaFechada.png") no-repeat center center;
+}
+
+
+.faqList .h3Active::after{
+    background: url("../image/setaAberta.png") no-repeat center center;
+}
+
+.faqList h3:hover{
+    color: #f14624;
+}
+
+
+.faqList div{
+    display: none;
+    max-height: 54px;
+    margin-top: 10px;
+}
+
+div.active{
+    display: block;
+}
+
+.faqList div span{
+    display: block;
+    max-width: 347px;
+    font-weight: 300;
+    font-size: 15px;
+}
+
